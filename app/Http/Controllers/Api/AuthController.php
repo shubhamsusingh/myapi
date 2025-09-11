@@ -10,6 +10,7 @@ use Illuminate\Support\Facades\Hash;
 class AuthController extends Controller
 {
     public function register(Request $request){
+        $text="";
         $request->validate([
             'username'=>'required|string|unique:users',
             'password'=>'required|string|min:6',
