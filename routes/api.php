@@ -7,4 +7,5 @@ Route::post('/register',[AuthController::class,'register']);
 Route::post('/login',[AuthController::class,'login']);
 Route::post('/logout', [AuthController::class, 'logout'])->middleware('auth:sanctum');
 Route::get('/qrcode', [QRController::class, 'generateQrCode']);
+Route::post('/mail',[QRController::class,'handleForm']);
 ?>
